@@ -780,6 +780,7 @@ VA US15BusFar US15_S US460Bus_E #panorama farms
 VA US15BusKey VA40_W US15_N #raleigh -> home 11-26
 VA US29 VA86 VA6_W #raleigh -> hershey
 VA US29 US33 I-64 #shanendoah trip 10-25
+VA US29 GalRd VA338
 VA US29BusChr US250Bus US29_N #uva track meet 4-26
 VA US33 VA280 US29 #shanendoah trip 10-25
 VA US48 I-81 WV/VA #dc -> charleston 11-26
